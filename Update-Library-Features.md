@@ -1,0 +1,1 @@
+The library feature is stored in the file `data/libraries.json`.

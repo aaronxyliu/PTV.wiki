@@ -35,4 +35,5 @@ test_corejs(root) {
         return new Version([core.version])
     else
         return new Version([])   // unknown version
+}
 ```

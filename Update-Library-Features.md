@@ -28,7 +28,7 @@ Following is an example.
 
 The version check function (given in `function` field) and version post-check function (given in `postfunction` field) should be defined in the **VersionDetermine** class in `content_scripts/detect.js`. The function receives the `root` pointer as the argument. The version should be  returned as an instance of the **Version** class.
 
-```(js)
+```(javascript)
 test_corejs(root) {
     const core = root.core
     if (core) 

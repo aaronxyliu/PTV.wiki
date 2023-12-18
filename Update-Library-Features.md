@@ -5,7 +5,7 @@ The library feature is stored in the file `data/libraries.json`. The data is sto
 | libname                 | Required  | Library name                                                 |
 | url                     | Optional  | The link to the library                                      |
 | function                | Optional  | The version check function, which will be invoked once the library is detected on the web page. |
-| versionfile             | Optional  | A json file containing pTree information for library versions. If the version check function fails, the library version will be determined by pTree matching through this file. |
+| versionfile             | Optional  | A json file containing pTree information for library versions. If the version check function fails, the library version will be determined by pTree matching through this file. All version files are placed under `data/versions/`.|
 | postfunction            | Optional  | The version post-check function. If both the version check function and the pTree matching fail, this function will be invoked. |
 | feature1                | Required  | Feature to identify the library's existence. It is a property list, each list item represents a property path. e.g. ["core", "locale"] means `window.core.locale`. The library exists if all properties in the list are detected. |
 | feature2, feature3, ... | Optional  | Optional more features. Sometimes, more than one feature is needed to identify a library, since the library structure changes a lot along with the version updating. The library exists if one of these features holds. |
